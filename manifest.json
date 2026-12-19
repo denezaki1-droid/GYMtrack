@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "GymTrack - إدارة قاعة الرياضة",
+  "short_name": "GymTrack",
+  "description": "تطبيق إدارة المنخرطين والاشتراكات في قاعة الرياضة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090a0d",
+  "theme_color": "#e10613",
+  "categories": ["fitness", "business", "productivity"],
+  "icons": [
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
